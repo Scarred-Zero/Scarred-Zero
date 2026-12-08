@@ -38,7 +38,7 @@ Analytical Hybrid Software Engineer specializing in **IT/OT convergence**, trans
 
 #### 🏠 Neek-Estate_Ltd — Real Estate Platform
 *Full-Stack Developer*
--   **Full-Stack Architecture:** Built a property management web platform handling 500+ active listings with sub-second database query resolution using **React** and **Node.js**.
+-   **Full-Stack Architecture:** Built a property management web platform handling 500+ active listings with sub-second database query resolution using **Python(FastApi)** and **Next.js**.
 
 #### 🚚 FastParlco Logistics & Telemetry Dashboard
 *Frontend Developer*
